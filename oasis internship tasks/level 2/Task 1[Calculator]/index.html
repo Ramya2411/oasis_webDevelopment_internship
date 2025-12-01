@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculator">
+    <div class="display">
+      <div id="expression" class="expression">0</div>
+      <div id="result" class="result">0</div>
+    </div>
+
+    <div class="keys">
+      <button class="btn" data-action="append">(</button>
+      <button class="btn" data-action="append">)</button>
+      <button class="btn" data-action="ans">ans</button>
+      <button class="btn" data-action="del">del</button>
+      <button class="btn" data-action="clear">clear</button>
+
+      <button class="btn" data-action="append">7</button>
+      <button class="btn" data-action="append">8</button>
+      <button class="btn" data-action="append">9</button>
+      <button class="btn" data-action="percent">%</button>
+      <button class="btn" data-action="sqrt">√</button>
+
+      <button class="btn" data-action="append">4</button>
+      <button class="btn" data-action="append">5</button>
+      <button class="btn" data-action="append">6</button>
+      <button class="btn" data-action="append">*</button>
+      <button class="btn" data-action="append">/</button>
+
+      <button class="btn" data-action="append">1</button>
+      <button class="btn" data-action="append">2</button>
+      <button class="btn" data-action="append">3</button>
+      <button class="btn" data-action="append">+</button>
+      <button class="btn" data-action="append">-</button>
+
+      <button class="btn" data-action="append">.</button>
+      <button class="btn" data-action="append">0</button>
+      <button class="btn" data-action="change-sign">±</button>
+      <button class="btn enter" data-action="calculate">ENTER</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

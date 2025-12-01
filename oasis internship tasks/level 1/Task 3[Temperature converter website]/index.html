@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Temperature Converter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-card">
+    <h1>Temperature converter</h1>
+
+    <!-- Input row -->
+    <div class="row">
+      <div class="field">
+        <label for="degree">Degrees</label>
+        <input type="number" id="degree" placeholder="Enter value">
+        <small id="error" class="error"></small>
+      </div>
+
+      <div class="field">
+        <label for="type">Type</label>
+        <select id="type">
+          <option value="celsius">Celsius (°C)</option>
+          <option value="fahrenheit">Fahrenheit (°F)</option>
+          <option value="kelvin">Kelvin (K)</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Result area -->
+    <div class="field result-field">
+      <label>Result</label>
+      <div id="result" class="result-display">--</div>
+    </div>
+
+    <!-- Button -->
+    <button id="convertBtn">Convert</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
